@@ -1,7 +1,67 @@
 {
-  "updated": "2026-11-28 16:28:54",
+  "updated": "2026-11-29 16:36:41",
   "count": 24,
   "articles": [
+    {
+      "title": "Petronas Makes First Delivery of Bio-LNG from Malaysia to Japan",
+      "link": "https://www.rigzone.com/news/petronas_makes_first_delivery_of_biolng_from_malaysia_to_japan-29-nov-2026-185186-article/?rss=true",
+      "description": "Petronas said it had delivered its maiden cargo of bio-liquefied natural gas from Malaysia to Japan under an agreement with Tokyo Gas.",
+      "pub_date": "2026-11-29T11:00:00Z",
+      "pub_display": "November 29, 2026",
+      "category": "lng",
+      "slug": "petronas-makes-first-delivery-of-bio-lng-from-malaysia-to-japan",
+      "read_time": 1,
+      "source": "Rigzone Latest",
+      "filename": "article-petronas-makes-first-delivery-of-bio-lng-from-malaysia-to-japan.html"
+    },
+    {
+      "title": "The World’s Energy Transition Is Outpacing Climate Diplomacy",
+      "link": "https://oilprice.com/Energy/Energy-General/The-Worlds-Energy-Transition-Is-Outpacing-Climate-Diplomacy.html",
+      "description": "The United Nations COP31 climate summit, held in Turkey from 9th to 22nd November, ended in a stalemate, with leaders unable to reach agreement on climate action. This has led climate activists and the governments of climate-change-affected states to criticise global leaders for the impasse, given ongoing concerns about the impact of climate change. Nevertheless, a green transition is underway around the globe despite inadequate action by several global leaders, a shift that is expected to displace vast quantities of oil, gas, and coal in the coming…",
+      "pub_date": "2026-11-29T10:00:00Z",
+      "pub_display": "November 29, 2026",
+      "category": "pipeline",
+      "slug": "the-world-s-energy-transition-is-outpacing-climate-diplomacy",
+      "read_time": 1,
+      "source": "OilPrice.com",
+      "filename": "article-the-world-s-energy-transition-is-outpacing-climate-diplomacy.html"
+    },
+    {
+      "title": "U.S. Builds Just 10% of Power Lines Needed to Meet Demand",
+      "link": "https://oilprice.com/Energy/Energy-General/US-Builds-Just-10-of-Power-Lines-Needed-to-Meet-Demand.html",
+      "description": "The U.S. power grids fail to keep up with surging electricity demand from AI and data centers, industry, and electrification. The grid bottleneck in power transmission is so extreme that it risks undermining America’s grid resilience and economy, and reducing competitiveness and energy affordability, researchers have warned. Soaring power demand contrasts with a deficit in power transmission capacity, energy policy researchers from Carnegie Mellon University and the University of California San Diego said in a Policy Forum paper published…",
+      "pub_date": "2026-11-28T16:00:00Z",
+      "pub_display": "November 28, 2026",
+      "category": "technology",
+      "slug": "u-s-builds-just-10-of-power-lines-needed-to-meet-demand",
+      "read_time": 1,
+      "source": "OilPrice.com",
+      "filename": "article-u-s-builds-just-10-of-power-lines-needed-to-meet-demand.html"
+    },
+    {
+      "title": "U.S. Deep-Sea Mining Plans Spark an Environmental and Legal Battle",
+      "link": "https://oilprice.com/Energy/Energy-General/US-Deep-Sea-Mining-Plans-Spark-an-Environmental-and-Legal-Battle.html",
+      "description": "Since coming into office, President Trump has pushed to develop the world’s first deep-sea mining project, despite pressure from the international community to hold off on seabed mining until there is a better understanding of the environmental implications. This year, the Trump administration auctioned the country’s first deep-sea mining leases in federal waters, despite a court ruling that the environmental clearance violated federal law, leaving uncertainty about whether such projects can proceed. In April 2025, President Trump introduced…",
+      "pub_date": "2026-11-28T14:00:00Z",
+      "pub_display": "November 28, 2026",
+      "category": "technology",
+      "slug": "u-s-deep-sea-mining-plans-spark-an-environmental-and-legal-battle",
+      "read_time": 1,
+      "source": "OilPrice.com",
+      "filename": "article-u-s-deep-sea-mining-plans-spark-an-environmental-and-legal-battle.html"
+    },
+    {
+      "title": "Energy Fuels Shelves Rare Earths to Run a Million-Pound Uranium Campaign",
+      "link": "https://oilprice.com/Energy/Energy-General/Energy-Fuels-Shelves-Rare-Earths-to-Run-a-Million-Pound-Uranium-Campaign.html",
+      "description": "The United States just got one step closer to its long-term goal of becoming completely independent when it comes to nuclear fuel. The largest conventional uranium mill in the country is gearing up to launch a major uranium processing campaign next month, pushing to process a whopping one million pounds of natural uranium concentrate (U3O8) by early next year. The move comes in anticipation of high demand in the coming year, and comes as part of a broader push to ramp up domestic uranium supply in order to reduce the country’s reliance on…",
+      "pub_date": "2026-11-28T12:00:00Z",
+      "pub_display": "November 28, 2026",
+      "category": "markets",
+      "slug": "energy-fuels-shelves-rare-earths-to-run-a-million-pound-uranium-campaign",
+      "read_time": 1,
+      "source": "OilPrice.com",
+      "filename": "article-energy-fuels-shelves-rare-earths-to-run-a-million-pound-uranium-campaign.html"
+    },
     {
       "title": "Rystad Says Russian Refinery Runs Drop to Lowest in Decades",
       "link": "https://www.rigzone.com/news/wire/rystad_says_russian_refinery_runs_drop_to_lowest_in_decades-28-nov-2026-185187-article/?rss=true",
@@ -183,18 +243,6 @@
       "filename": "article-the-oil-glut-everyone-expected-is-looking-increasingly-elusive.html"
     },
     {
-      "title": "Soaring Fuel Prices Threaten to Push More Airlines Into Bankruptcy",
-      "link": "https://oilprice.com/Energy/Energy-General/Soaring-Fuel-Prices-Threaten-to-Push-More-Airlines-Into-Bankruptcy.html",
-      "description": "More airlines could soon collapse, the boss of Easyjet has warned, as soaring fuel costs push carriers to the brink. Kenton Jarvis, the company’s chief executive, said Easyjet had sought to swerve the surge in jet fuel prices via a process known as hedging, in which fuel contracts are bought in advance to avoid exposure to short-term price volatility. As much as 69 per cent of the firm’s fuel consumption for the year to September had been hedged at “favourable rates” compared to current prices, Jarvis said. But other…",
-      "pub_date": "2026-11-27T11:00:00Z",
-      "pub_display": "November 27, 2026",
-      "category": "markets",
-      "slug": "soaring-fuel-prices-threaten-to-push-more-airlines-into-bankruptcy",
-      "read_time": 1,
-      "source": "OilPrice.com",
-      "filename": "article-soaring-fuel-prices-threaten-to-push-more-airlines-into-bankruptcy.html"
-    },
-    {
       "title": "Oil Surge Pushes Indonesia to Mull First Subsidized Fuel Price Hike in Years",
       "link": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Surge-Pushes-Indonesia-to-Mull-First-Subsidized-Fuel-Price-Hike-in-Years.html",
       "description": "Indonesia, the largest economy in Southeast Asia, has discussed hiking the price of subsidized fuel for the first time since 2022, as the weakening local currency and persistently high oil prices weigh on government outlays for funding the subsidies. Indonesia, the world’s fourth-most populous country, hasn’t removed or reduced subsidies for gasoline and fuel amid the Strait of Hormuz crisis. The country, a net oil importer despite having domestic oil production, has subsidized fuel in one form or another since it gained independence…",
@@ -241,54 +289,6 @@
       "read_time": 1,
       "source": "OilPrice.com",
       "filename": "article-copper-heads-for-first-weekly-gain-since-early-october-after-6-5-surge.html"
-    },
-    {
-      "title": "Petronas Greenlights Suriname's 1st Offshore Gas Project",
-      "link": "https://www.rigzone.com/news/petronas_greenlights_surinames_1st_offshore_gas_project-27-nov-2026-185181-article/?rss=true",
-      "description": "Petronas and Staatsolie made a positive Final Investment Decision to develop the Sloanea field offshore Suriname for liquefied natural gas production.",
-      "pub_date": "2026-11-27T09:21:44Z",
-      "pub_display": "November 27, 2026",
-      "category": "lng",
-      "slug": "petronas-greenlights-surinames-1st-offshore-gas-project",
-      "read_time": 1,
-      "source": "Rigzone Latest",
-      "filename": "article-petronas-greenlights-surinames-1st-offshore-gas-project.html"
-    },
-    {
-      "title": "Trump Urges Putin to End Aggression as Europe Braces for U.S. Military Cuts",
-      "link": "https://oilprice.com/Geopolitics/Europe/Trump-Urges-Putin-to-End-Aggression-as-Europe-Braces-for-US-Military-Cuts.html",
-      "description": "US President Donald Trump has called on Russian President Vladimir Putin to halt all military aggression in Europe to pave the way for a Ukraine peace deal, even as Washington postpones a major overhaul of its military footprint on the Continent. In a Truth Social post, Trump wrote that during recent talks in China with Putin, he pressed the Russian leader to \"pull back all military aggression against territories throughout Europe, in the hopes that a deal can be made between Russia and Ukraine, and made quickly.\" Describing the conflict as a \"complete…",
-      "pub_date": "2026-11-27T09:00:00Z",
-      "pub_display": "November 27, 2026",
-      "category": "technology",
-      "slug": "trump-urges-putin-to-end-aggression-as-europe-braces-for-u-s-military-cuts",
-      "read_time": 1,
-      "source": "OilPrice.com",
-      "filename": "article-trump-urges-putin-to-end-aggression-as-europe-braces-for-u-s-military-cuts.html"
-    },
-    {
-      "title": "U.S. Encouraged Iraq and Venezuela to Leave OPEC, Sources Say",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/US-Pushed-Iraq-and-Venezuela-to-Consider-Quitting-OPEC-Sources-Say.html",
-      "description": "The U.S. Administration early this year encouraged two of OPEC’s five founding members, Iraq and Venezuela, to leave the cartel, Reuters reported on Friday, quoting multiple sources with knowledge of the matter. Iraq and Venezuela have brushed aside this push from the Trump Administration, so far. The U.S. Administration wanted oil production in both Iraq and Venezuela to increase, and was concerned that the OPEC and OPEC+ agreements and production quotas would hamstring any output gains. In Venezuela’s case, the U.S. has had leverage…",
-      "pub_date": "2026-11-27T08:30:00Z",
-      "pub_display": "November 27, 2026",
-      "category": "production",
-      "slug": "u-s-encouraged-iraq-and-venezuela-to-leave-opec-sources-say",
-      "read_time": 1,
-      "source": "OilPrice.com",
-      "filename": "article-u-s-encouraged-iraq-and-venezuela-to-leave-opec-sources-say.html"
-    },
-    {
-      "title": "Deadly Houthi Strike at Jazan Refinery Halts Some Operations",
-      "link": "https://www.rigzone.com/news/wire/deadly_houthi_strike_at_jazan_refinery_halts_some_operations-27-nov-2026-185180-article/?rss=true",
-      "description": "An attack on Saudi Arabia's oil refinery in the southern province of Jazan temporarily halted some of the facility's operations and killed one worker, the latest assault by Yemen's Iran-backed Houthis on the kingdom's energy assets.",
-      "pub_date": "2026-11-27T08:03:11Z",
-      "pub_display": "November 27, 2026",
-      "category": "production",
-      "slug": "deadly-houthi-strike-at-jazan-refinery-halts-some-operations",
-      "read_time": 1,
-      "source": "Rigzone Latest",
-      "filename": "article-deadly-houthi-strike-at-jazan-refinery-halts-some-operations.html"
     }
   ]
 }
