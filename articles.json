@@ -1,7 +1,79 @@
 {
-  "updated": "2026-12-04 16:30:55",
+  "updated": "2026-12-05 16:41:06",
   "count": 24,
   "articles": [
+    {
+      "title": "Key Ingredient for Canada Pipelines Climbs",
+      "link": "https://www.rigzone.com/news/wire/key_ingredient_for_canada_pipelines_climbs-05-dec-2026-185244-article/?rss=true",
+      "description": "A crucial ingredient used in shipping crude oil by pipelines in Canada has risen to its highest price premium since April.",
+      "pub_date": "2026-12-05T12:00:00Z",
+      "pub_display": "December 5, 2026",
+      "category": "markets",
+      "slug": "key-ingredient-for-canada-pipelines-climbs",
+      "read_time": 1,
+      "source": "Rigzone Latest",
+      "filename": "article-key-ingredient-for-canada-pipelines-climbs.html"
+    },
+    {
+      "title": "Trump’s Solar Crackdown Sparks Growing Republican Opposition",
+      "link": "https://oilprice.com/Alternative-Energy/Solar-Energy/Trumps-Solar-Crackdown-Sparks-Growing-Republican-Opposition.html",
+      "description": "President Trump has favoured fossil fuels and nuclear power since coming into power last year, while criticising renewable energy development. Over the last two years, Trump has tried to restrict the deployment of green energy through various executive orders and by reforming the energy sector as part of his One Big Beautiful Bill Act. While he has mainly focused on cancelling wind projects, solar power has also been hit hard. In July 2025, the One Big Beautiful Bill Act took effect, making significant cuts to funding for wind and solar power and…",
+      "pub_date": "2026-12-05T10:00:00Z",
+      "pub_display": "December 5, 2026",
+      "category": "technology",
+      "slug": "trump-s-solar-crackdown-sparks-growing-republican-opposition",
+      "read_time": 1,
+      "source": "OilPrice.com",
+      "filename": "article-trump-s-solar-crackdown-sparks-growing-republican-opposition.html"
+    },
+    {
+      "title": "Oil Ends Week Lower Amid Market Slump",
+      "link": "https://www.rigzone.com/news/wire/oil_ends_week_lower_amid_market_slump-04-dec-2026-185247-article/?rss=true",
+      "description": "Oil posted a weekly loss amid a broader market selloff on Friday and growing expectations of a supply surplus in 2027.",
+      "pub_date": "2026-12-04T20:43:42Z",
+      "pub_display": "December 4, 2026",
+      "category": "markets",
+      "slug": "oil-ends-week-lower-amid-market-slump",
+      "read_time": 1,
+      "source": "Rigzone Latest",
+      "filename": "article-oil-ends-week-lower-amid-market-slump.html"
+    },
+    {
+      "title": "Ukraine Refinery Attacks Leave Russia Facing Record Fuel Bill",
+      "link": "https://www.rigzone.com/news/wire/ukraine_refinery_attacks_leave_russia_facing_record_fuel_bill-04-dec-2026-185246-article/?rss=true",
+      "description": "Ukraine's attacks on Russia's oil refining industry are taking a growing toll on the Kremlin's finances.",
+      "pub_date": "2026-12-04T20:00:01Z",
+      "pub_display": "December 4, 2026",
+      "category": "technology",
+      "slug": "ukraine-refinery-attacks-leave-russia-facing-record-fuel-bill",
+      "read_time": 1,
+      "source": "Rigzone Latest",
+      "filename": "article-ukraine-refinery-attacks-leave-russia-facing-record-fuel-bill.html"
+    },
+    {
+      "title": "MIT Lithium Method Tops 95% Extraction Across 17 Rock Types",
+      "link": "https://oilprice.com/Metals/Commodities/MIT-Lithium-Method-Tops-95-Extraction-Across-17-Rock-Types.html",
+      "description": "The production of lithium underpins the entire clean energy transition. The ‘white gold’ is essential in a wide range of clean energy tech components, but most critically is an essential ingredient in the batteries that are enabling the advance of electrification at a global scale. Lithium-ion batteries power electric vehicles, grid-scale energy storage, and smaller solar-plus-battery energy systems that are currently taking off in emerging economies. The problem is that lithium production itself is a resource-intensive and dirty business.…",
+      "pub_date": "2026-12-04T17:00:00Z",
+      "pub_display": "December 4, 2026",
+      "category": "production",
+      "slug": "mit-lithium-method-tops-95-extraction-across-17-rock-types",
+      "read_time": 1,
+      "source": "OilPrice.com",
+      "filename": "article-mit-lithium-method-tops-95-extraction-across-17-rock-types.html"
+    },
+    {
+      "title": "Chevron to Raise Overseas Upstream Investment, Curb US Shale Spending",
+      "link": "https://www.rigzone.com/news/chevron_to_raise_overseas_upstream_investment_curb_us_shale_spending-04-dec-2026-185242-article/?rss=true",
+      "description": "Chevron is banking on capital efficiencies to hold down U.S. upstream spending in 2027 while the company aims to maintain production levels in the country.",
+      "pub_date": "2026-12-04T16:21:27Z",
+      "pub_display": "December 4, 2026",
+      "category": "production",
+      "slug": "chevron-to-raise-overseas-upstream-investment-curb-us-shale-spending",
+      "read_time": 1,
+      "source": "Rigzone Latest",
+      "filename": "article-chevron-to-raise-overseas-upstream-investment-curb-us-shale-spending.html"
+    },
     {
       "title": "China's Floating Stockpile of Iranian Oil Comes to an End",
       "link": "https://www.rigzone.com/news/wire/chinas_floating_stockpile_of_iranian_oil_comes_to_an_end-04-dec-2026-185245-article/?rss=true",
@@ -27,16 +99,16 @@
       "filename": "article-shell-uses-water-injection-at-goa-asset-to-boost-recovery.html"
     },
     {
-      "title": "Chevron to Raise Overseas Investment, Cut US Shale Spending",
-      "link": "https://www.rigzone.com/news/chevron_to_raise_overseas_investment_cut_us_shale_spending-04-dec-2026-185242-article/?rss=true",
-      "description": "Chevron is banking on capital efficiencies to hold down U.S. upstream spending in 2027 while the company aims to maintain production levels in the country.",
-      "pub_date": "2026-12-04T15:30:22Z",
+      "title": "Earth’s Ores Beat Most Asteroids, a New Space Mining Report Finds",
+      "link": "https://oilprice.com/Metals/Commodities/Earths-Ores-Beat-Most-Asteroids-a-New-Space-Mining-Report-Finds.html",
+      "description": "Interlune, a Seattle startup that has yet to land anything on the Moon, says it holds nearly $500 million in binding agreements to sell helium-3, an isotope it plans to scoop out of lunar soil. Most of the buyers, according to the company's July release, make the refrigerators that keep quantum computers cold. Asteroid mining, by contrast, has yet to reach commercial production, and a report this week from the International Copper Study Group (ICSG) explains why the platinum-and-gold version of the pitch is the hard one. The better the haul, the…",
+      "pub_date": "2026-12-04T15:00:00Z",
       "pub_display": "December 4, 2026",
       "category": "production",
-      "slug": "chevron-to-raise-overseas-investment-cut-us-shale-spending",
+      "slug": "earth-s-ores-beat-most-asteroids-a-new-space-mining-report-finds",
       "read_time": 1,
-      "source": "Rigzone Latest",
-      "filename": "article-chevron-to-raise-overseas-investment-cut-us-shale-spending.html"
+      "source": "OilPrice.com",
+      "filename": "article-earth-s-ores-beat-most-asteroids-a-new-space-mining-report-finds.html"
     },
     {
       "title": "Petronas Strikes More Oil offshore Suriname",
@@ -63,6 +135,30 @@
       "filename": "article-gulf-coast-refinery-utilization-sets-new-record.html"
     },
     {
+      "title": "U.S. Oil, Gas Rig Count Still Stuck in the Mud",
+      "link": "https://oilprice.com/Energy/Crude-Oil/US-Oil-Gas-Rig-Count-Still-Stuck-in-the-Mud.html",
+      "description": "The total number of active drilling rigs for oil and gas in the United States stayed the same for the second week in a row, according to new data that Baker Hughes published Friday. The total rig count in the US remains at 607, up 58 from this same time last year. The number of active oil rigs stayed at 470 during the latest reporting period, according to the data. This is 57 above this same time last year. The number of gas rigs also stayed the same at 127, which is 2 less than this time last year. Miscellaneous rigs stayed the same at 10. The…",
+      "pub_date": "2026-12-04T12:32:00Z",
+      "pub_display": "December 4, 2026",
+      "category": "technology",
+      "slug": "u-s-oil-gas-rig-count-still-stuck-in-the-mud",
+      "read_time": 1,
+      "source": "OilPrice.com",
+      "filename": "article-u-s-oil-gas-rig-count-still-stuck-in-the-mud.html"
+    },
+    {
+      "title": "Britain’s Biggest Undeveloped Oilfield Faces Fresh Delays",
+      "link": "https://oilprice.com/Energy/Energy-General/Britains-Biggest-Undeveloped-Oilfield-Faces-Fresh-Delays.html",
+      "description": "Andy Burnham has been warned that opposing an oil drilling project at Rosebank in the North Sea would constitute “gesture politics” as a decision is set to be pushed back into the new year. Reports on Wednesday suggested that energy secretary Miatta Fahnbulleh will not make an announcement on Rosebank until 2027. The government has been warned that the failure to sign off on the major drilling field could leave jobs and energy security at risk. Russell Borthwick, chief executive at Aberdeen & Grampian Chamber of…",
+      "pub_date": "2026-12-04T11:00:00Z",
+      "pub_display": "December 4, 2026",
+      "category": "exploration",
+      "slug": "britain-s-biggest-undeveloped-oilfield-faces-fresh-delays",
+      "read_time": 1,
+      "source": "OilPrice.com",
+      "filename": "article-britain-s-biggest-undeveloped-oilfield-faces-fresh-delays.html"
+    },
+    {
       "title": "BP Sets Up $6.1B Trust to Settle Deepwater Horizon Payments",
       "link": "https://www.rigzone.com/news/bp_sets_up_61b_trust_to_settle_deepwater_horizon_payments-04-dec-2026-185238-article/?rss=true",
       "description": "BP has established a $6.1 billion trust, funded using available cash, to pay remaining penalties and settlements over the deadly Deepwater Horizon catastrophe in the Gulf of America in 2010.",
@@ -73,6 +169,18 @@
       "read_time": 1,
       "source": "Rigzone Latest",
       "filename": "article-bp-sets-up-6-1b-trust-to-settle-deepwater-horizon-payments.html"
+    },
+    {
+      "title": "Oil Prices Tumble as Demand Fears Overshadow Hormuz Risks",
+      "link": "https://oilprice.com/Energy/Crude-Oil/Oil-Prices-Tumble-as-Demand-Fears-Overshadow-Hormuz-Risks.html",
+      "description": "Oil prices head for a $5 weekly loss as rising U.S. inventories and weakening Chinese demand outweigh persistent Middle East risks. Friday, December 04, 2026 Oil prices are set for a hefty $5 per barrel loss this week as rising US crude and product inventories, thin trading activity after weeks of profit-taking and weakening Chinese demand have all joined forces, pushing ICE Brent down to $90 per barrel. The situation in the Middle East seems to be stuck on repeat, with Iran claiming 2-3 tanker attacks every day, only for Hormuz transits to continue…",
+      "pub_date": "2026-12-04T10:44:00Z",
+      "pub_display": "December 4, 2026",
+      "category": "markets",
+      "slug": "oil-prices-tumble-as-demand-fears-overshadow-hormuz-risks",
+      "read_time": 1,
+      "source": "OilPrice.com",
+      "filename": "article-oil-prices-tumble-as-demand-fears-overshadow-hormuz-risks.html"
     },
     {
       "title": "NSTA Offers 5 Awards in 2nd UK Carbon Storage Round",
@@ -181,114 +289,6 @@
       "read_time": 1,
       "source": "OilPrice.com",
       "filename": "article-europe-targets-fuel-supply-to-russia-in-meeting-on-shadow-fleet-deterrence.html"
-    },
-    {
-      "title": "Shell takes FID on Teja-Pepulut and Temu-Inai gas fields in Malaysia",
-      "link": "https://www.offshore-technology.com/news/shell-fid-teja-pepulut-temu-inai-gas-malaysia/",
-      "description": "Sarawak Shell, a part of Shell, has decided to proceed with the development of the Teja-Pepulut and Temu-Inai gas fields, located about 150km northwest of Bintulu, offshore Sarawak, Malaysia.",
-      "pub_date": "2026-12-04T07:41:19Z",
-      "pub_display": "December 4, 2026",
-      "category": "offshore",
-      "slug": "shell-takes-fid-on-teja-pepulut-and-temu-inai-gas-fields-in-malaysia",
-      "read_time": 1,
-      "source": "Offshore Technology",
-      "filename": "article-shell-takes-fid-on-teja-pepulut-and-temu-inai-gas-fields-in-malaysia.html"
-    },
-    {
-      "title": "UK Approves 16 Battery and Pumped Hydro Storage Projects",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/UK-Approves-16-Battery-and-Pumped-Hydro-Storage-Projects.html",
-      "description": "The UK’s energy watchdog, Ofgem, and the UK government on Friday approved 16 battery and pumped hydro projects under a Long Duration Electricity Storage scheme aimed at boosting renewable energy supply when it is most needed. The scheme will increase energy security as it would add capacity of 7.6 gigawatts (GW) that could be released when necessary. The 16 major electricity storage projects are expected to help Britain store more of its clean, cheap, homegrown power, tackling constraints on the grid and cutting the…",
-      "pub_date": "2026-12-04T07:30:00Z",
-      "pub_display": "December 4, 2026",
-      "category": "markets",
-      "slug": "uk-approves-16-battery-and-pumped-hydro-storage-projects",
-      "read_time": 1,
-      "source": "OilPrice.com",
-      "filename": "article-uk-approves-16-battery-and-pumped-hydro-storage-projects.html"
-    },
-    {
-      "title": "Oil Markets Torn Between Tanker Attacks and Record U.S. Production",
-      "link": "https://oilprice.com/Energy/Energy-General/Oil-Markets-Torn-Between-Tanker-Attacks-and-Record-US-Production.html",
-      "description": "January WTI crude oil futures are higher for the week, but the market has given back much of its early gain. Reports of tanker attacks near the Strait of Hormuz brought buyers back, while rising U.S. inventories and record production gave sellers a reason to press on Thursday. At 23:44 GMT Thursday, January, WTI crude oil futures were trading at $84.35, up $1.27 or 1.53% for the week. The contract had traded as high as $88.09 and as low as $82.28. The market is still dealing with two supply stories. Tanker attacks have increased the risk of a disruption…",
-      "pub_date": "2026-12-04T06:30:00Z",
-      "pub_display": "December 4, 2026",
-      "category": "markets",
-      "slug": "oil-markets-torn-between-tanker-attacks-and-record-u-s-production",
-      "read_time": 1,
-      "source": "OilPrice.com",
-      "filename": "article-oil-markets-torn-between-tanker-attacks-and-record-u-s-production.html"
-    },
-    {
-      "title": "Saudi Arabia’s Oil Infrastructure Faces a Growing Houthi Threat",
-      "link": "https://oilprice.com/Energy/Energy-General/Saudi-Arabias-Oil-Infrastructure-Faces-a-Growing-Houthi-Threat.html",
-      "description": "Politics, Geopolitics & Conflict Saudi Arabia is shooting down most of what the Houthis fire and still cannot protect its oil infrastructure. Two Houthi strikes got through at Ras Tanura, the kingdom's largest refinery, one hitting the refinery and one the export terminal. A projectile hit the Red Sea port of Jazan on Nov. 25. Overnight on Nov. 30, a Houthi missile killed about 60 Yemeni soldiers at a border base in Asir, and cruise missiles were fired at Riyadh the next day. The Houthis have told shipping companies to clear out of Jeddah and…",
-      "pub_date": "2026-12-04T06:30:00Z",
-      "pub_display": "December 4, 2026",
-      "category": "lng",
-      "slug": "saudi-arabia-s-oil-infrastructure-faces-a-growing-houthi-threat",
-      "read_time": 1,
-      "source": "OilPrice.com",
-      "filename": "article-saudi-arabia-s-oil-infrastructure-faces-a-growing-houthi-threat.html"
-    },
-    {
-      "title": "Winter Threatens to Sever Iran’s Caspian Lifeline",
-      "link": "https://oilprice.com/Energy/Energy-General/Winter-Threatens-to-Sever-Irans-Caspian-Lifeline.html",
-      "description": "The Caspian is now the only sea route left for Iran-Russia trade, and winter is about to cut that in half when ice closes in on Astrakhan and Olya, Russia's two Volga ports, from December to the end of April. Caspian shipping usually plunges 60%-70% over the season, and the Caspian now carries nearly a third of Iran's basic-goods imports, up from 18% in March. The route was already congested going into winter, with around 100 ships waiting anchored off Iran’s three main Caspian ports as of November 24. Iran can mostly feed its people…",
-      "pub_date": "2026-12-04T06:30:00Z",
-      "pub_display": "December 4, 2026",
-      "category": "lng",
-      "slug": "winter-threatens-to-sever-iran-s-caspian-lifeline",
-      "read_time": 1,
-      "source": "OilPrice.com",
-      "filename": "article-winter-threatens-to-sever-iran-s-caspian-lifeline.html"
-    },
-    {
-      "title": "Macquarie Sees 3 Million Bpd Global Oil Surplus in 2027",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/Macquarie-Sees-3-Million-Bpd-Global-Oil-Surplus-in-2027.html",
-      "description": "Global oil supply could outstrip demand by some 3 million barrels per day (bpd) next year, Macquarie Group said, joining other banks and analysts in forecasting a considerable glut in 2027. The higher supply will push oil prices lower, according to Macquarie, which now sees Brent Crude prices averaging $78 per barrel next year, down from $82 a barrel previously projected. Early on Friday in Asian trade, Brent Crude prices had slid to $92 per barrel, despite increasingly frequent reports about tankers hitting mines in the…",
-      "pub_date": "2026-12-04T06:30:00Z",
-      "pub_display": "December 4, 2026",
-      "category": "markets",
-      "slug": "macquarie-sees-3-million-bpd-global-oil-surplus-in-2027",
-      "read_time": 1,
-      "source": "OilPrice.com",
-      "filename": "article-macquarie-sees-3-million-bpd-global-oil-surplus-in-2027.html"
-    },
-    {
-      "title": "Russia Ramps Up Arctic LNG Shipments to Asia Ahead of EU Ban",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/Russia-Ramps-Up-Arctic-LNG-Shipments-to-Asia-Ahead-of-EU-Ban.html",
-      "description": "Russia’s LNG exporters have raised their shipments to Asia via the Northern Sea Route in the June-November window in 2026, as Yamal LNG hiked volumes by a third and Arctic LNG 2 shipments jumped 1.8 times, Russian business daily Kommersant reported on Friday, quoting ship-tracking data by Kpler. The LNG shipments to Asia via the Arctic for this year ended with Novatek’s Yamal LNG boosting volumes by one third to 2.63 million tons, and the sanctioned Arctic LNG 2 raising shipments 1.8-fold to 1.54 million tons, according to the…",
-      "pub_date": "2026-12-04T06:00:00Z",
-      "pub_display": "December 4, 2026",
-      "category": "lng",
-      "slug": "russia-ramps-up-arctic-lng-shipments-to-asia-ahead-of-eu-ban",
-      "read_time": 1,
-      "source": "OilPrice.com",
-      "filename": "article-russia-ramps-up-arctic-lng-shipments-to-asia-ahead-of-eu-ban.html"
-    },
-    {
-      "title": "Europe Is Burning Through Its Gas Reserves at the Fastest Pace in a Decade",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/Europe-Is-Burning-Through-Its-Gas-Reserves-at-the-Fastest-Pace-in-a-Decade.html",
-      "description": "European natural gas buffers are draining at the fastest pace in a decade, which puts further strain on winter supply and risks hiking prices next year when storage further depletes. As of December 3, gas storage sites across the EU were only 63% full, according to data from Gas Infrastructure Europe (GIE). This figure compares to EU storage sites full at 74% in early December 2025. The most Europe managed to stash in gas caverns ahead of the cold snaps was sites full only 76% on average across the EU as of October 27. In just over five weeks,…",
-      "pub_date": "2026-12-04T04:30:00Z",
-      "pub_display": "December 4, 2026",
-      "category": "markets",
-      "slug": "europe-is-burning-through-its-gas-reserves-at-the-fastest-pace-in-a-decade",
-      "read_time": 1,
-      "source": "OilPrice.com",
-      "filename": "article-europe-is-burning-through-its-gas-reserves-at-the-fastest-pace-in-a-decade.html"
-    },
-    {
-      "title": "India’s Gasoline Benchmark Falls 28% but Pain at the Pump Persists",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/Indias-Gasoline-Benchmark-Falls-28-but-Pain-at-the-Pump-Persists.html",
-      "description": "India saw some relief from the energy crunch last month, as the country’s benchmark gasoline price dipped below $100 per barrel for the first time since the start of this fiscal year. The price saw a 28.5% drop from October peaks of close to $140 per barrel to $99.66 per barrel, the Hindustan Times reported, citing energy industry executives. The diesel benchmark also dropped by an even more significant 30.55% from its April peak of $187.92 per barrel, but it remained in three-digit territory at $130.51 per barrel last month. Despite these…",
-      "pub_date": "2026-12-04T03:00:00Z",
-      "pub_display": "December 4, 2026",
-      "category": "production",
-      "slug": "india-s-gasoline-benchmark-falls-28-but-pain-at-the-pump-persists",
-      "read_time": 1,
-      "source": "OilPrice.com",
-      "filename": "article-india-s-gasoline-benchmark-falls-28-but-pain-at-the-pump-persists.html"
     }
   ]
 }
