@@ -1,7 +1,79 @@
 {
-  "updated": "2026-12-05 16:41:06",
+  "updated": "2026-12-06 16:41:49",
   "count": 24,
   "articles": [
+    {
+      "title": "UK Government Endorses Hartlepool Advanced Nuclear Project",
+      "link": "https://www.rigzone.com/news/uk_government_endorses_hartlepool_advanced_nuclear_project-06-dec-2026-185241-article/?rss=true",
+      "description": "X-Energy and Centrica have received in-principle government endorsement for an advanced nuclear reactor project in Hartlepool, England, capable of powering about 1.5 million homes.",
+      "pub_date": "2026-12-06T11:00:00Z",
+      "pub_display": "December 6, 2026",
+      "category": "production",
+      "slug": "uk-government-endorses-hartlepool-advanced-nuclear-project",
+      "read_time": 1,
+      "source": "Rigzone Latest",
+      "filename": "article-uk-government-endorses-hartlepool-advanced-nuclear-project.html"
+    },
+    {
+      "title": "How the Iran War Is Permanently Reshaping Global Energy Markets",
+      "link": "https://oilprice.com/Energy/Energy-General/How-the-Iran-War-Is-Permanently-Reshaping-Global-Energy-Markets.html",
+      "description": "Several international organisations and energy experts now expect long-term change in the global energy landscape in response to the closure of the Strait of Hormuz and ongoing geopolitical challenges. While limitations on trade through the waterway were initially expected to encourage companies to reroute energy trade only temporarily, several months of restrictions have revealed widespread vulnerabilities in international energy trade, which are expected to spur a broader shift in global trade routes. The closure of the Strait of Hormuz following…",
+      "pub_date": "2026-12-06T10:00:00Z",
+      "pub_display": "December 6, 2026",
+      "category": "markets",
+      "slug": "how-the-iran-war-is-permanently-reshaping-global-energy-markets",
+      "read_time": 1,
+      "source": "OilPrice.com",
+      "filename": "article-how-the-iran-war-is-permanently-reshaping-global-energy-markets.html"
+    },
+    {
+      "title": "Russia Nears a Second Gas Route to China as Europe Closes Its Market",
+      "link": "https://oilprice.com/Energy/Natural-Gas/Russia-Nears-a-Second-Gas-Route-to-China-as-Europe-Closes-Its-Market.html",
+      "description": "Gazprom expects to open a second pipeline route to China in January 2027, the same month the EU’s ban on Russian LNG takes full effect. On December 1, Gazprom officials announced that the 828-kilometer Belogorsk–Khabarovsk pipeline was 98.5% complete and connected at both ends. Once in service, it will give Gazprom the flexibility to draw on fields across Eastern Siberia and off Sakhalin Island to supply its biggest customer in Asia. The new Far Eastern route will eventually carry 12 billion m3/year of natural gas to China. This comes…",
+      "pub_date": "2026-12-05T18:00:00Z",
+      "pub_display": "December 5, 2026",
+      "category": "markets",
+      "slug": "russia-nears-a-second-gas-route-to-china-as-europe-closes-its-market",
+      "read_time": 1,
+      "source": "OilPrice.com",
+      "filename": "article-russia-nears-a-second-gas-route-to-china-as-europe-closes-its-market.html"
+    },
+    {
+      "title": "Trump Officials Claim U.S. Could Get $3.5B from Bizarre Lukoil Deal",
+      "link": "https://oilprice.com/Energy/Energy-General/Trump-Officials-Claim-US-Could-Get-35B-from-Bizarre-Lukoil-Deal.html",
+      "description": "The recently announced deal in which a U.S.-led consortium proposes to buy the international assets of Russia’s sanctioned oil giant Lukoil could yield over $3.5 billion for the United States if it goes through, The Associated Press reported this week, citing two senior government officials. The structure and the currently known parameters of the deal point to a very unusual and controversial agreement that raises red flags even as it settles definitively the fate of the Lukoil assets sprawling from refineries in Europe to upstream assets…",
+      "pub_date": "2026-12-05T16:00:00Z",
+      "pub_display": "December 5, 2026",
+      "category": "technology",
+      "slug": "trump-officials-claim-u-s-could-get-3-5b-from-bizarre-lukoil-deal",
+      "read_time": 1,
+      "source": "OilPrice.com",
+      "filename": "article-trump-officials-claim-u-s-could-get-3-5b-from-bizarre-lukoil-deal.html"
+    },
+    {
+      "title": "Iran Braces for a Winter of Blackouts and Gas Shortages",
+      "link": "https://oilprice.com/Energy/Energy-General/Iran-Braces-for-a-Winter-of-Blackouts-and-Gas-Shortages.html",
+      "description": "Iran is facing an energy crisis in the lead-up to the winter months following over half a year of United States naval blockade at Iranian ports and strict sanctions on Iranian energy. The U.S. moves have hit Iran’s economy hard and left the country facing severe energy shortages. Before the U.S.-Israeli-led intervention in Iran on 28th February, Iran was already facing gas shortages and regular power cuts. However, the recent blockades, sanctions, and destruction of Iran’s energy infrastructure have made the situation even more dire.…",
+      "pub_date": "2026-12-05T14:00:00Z",
+      "pub_display": "December 5, 2026",
+      "category": "regulations",
+      "slug": "iran-braces-for-a-winter-of-blackouts-and-gas-shortages",
+      "read_time": 1,
+      "source": "OilPrice.com",
+      "filename": "article-iran-braces-for-a-winter-of-blackouts-and-gas-shortages.html"
+    },
+    {
+      "title": "Can an Underwater Kite Finally Make Tidal Power Commercially Viable?",
+      "link": "https://oilprice.com/Energy/Energy-General/Can-an-Underwater-Kite-Finally-Make-Tidal-Power-Commercially-Viable.html",
+      "description": "The world’s oceans hold an unfathomably vast amount of energy potential. At a time when the world’s energy assets and planetary boundaries are being stretched to their limit by the artificial intelligence boom and continued economic development, tapping into that energy via tidal and wave energy technologies could be an essential strategy for energy security as well as climate change mitigation. In the United States alone, the energy potential of marine sources is a whopping 2,300 terawatt hours per year, or 57 percent of the…",
+      "pub_date": "2026-12-05T12:00:00Z",
+      "pub_display": "December 5, 2026",
+      "category": "production",
+      "slug": "can-an-underwater-kite-finally-make-tidal-power-commercially-viable",
+      "read_time": 1,
+      "source": "OilPrice.com",
+      "filename": "article-can-an-underwater-kite-finally-make-tidal-power-commercially-viable.html"
+    },
     {
       "title": "Key Ingredient for Canada Pipelines Climbs",
       "link": "https://www.rigzone.com/news/wire/key_ingredient_for_canada_pipelines_climbs-05-dec-2026-185244-article/?rss=true",
@@ -217,78 +289,6 @@
       "read_time": 1,
       "source": "OilPrice.com",
       "filename": "article-uk-mulls-changes-to-wind-power-trade-to-slash-grid-balancing-cost.html"
-    },
-    {
-      "title": "OKEA begins production at Bestla field in North Sea",
-      "link": "https://www.offshore-technology.com/news/okea-begins-production-bestla-north-sea/",
-      "description": "OKEA commenced production from Bestla field in the northern North Sea, reporting that the project finished ahead of schedule and below budget.",
-      "pub_date": "2026-12-04T09:19:39Z",
-      "pub_display": "December 4, 2026",
-      "category": "production",
-      "slug": "okea-begins-production-at-bestla-field-in-north-sea",
-      "read_time": 1,
-      "source": "Offshore Technology",
-      "filename": "article-okea-begins-production-at-bestla-field-in-north-sea.html"
-    },
-    {
-      "title": "bp establishes $6.1bn trust to cover Deepwater Horizon settlement",
-      "link": "https://www.offshore-technology.com/news/bp-6-1bn-trust-deepwater-horizon-settlement/",
-      "description": "bp has announced the creation of an irrevocable trust containing $6.1bn to cover its outstanding financial obligations stemming from the 2010 Deepwater Horizon oil spill.",
-      "pub_date": "2026-12-04T09:18:39Z",
-      "pub_display": "December 4, 2026",
-      "category": "offshore",
-      "slug": "bp-establishes-6-1bn-trust-to-cover-deepwater-horizon-settlement",
-      "read_time": 1,
-      "source": "Offshore Technology",
-      "filename": "article-bp-establishes-6-1bn-trust-to-cover-deepwater-horizon-settlement.html"
-    },
-    {
-      "title": "Iran Claims Three More Tankers Hit Mines in Hormuz",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Three-More-Tankers-Hit-Mines-in-Hormuz.html",
-      "description": "Iran’s Revolutionary Guards claimed Friday that three oil tankers struck naval mines in the Strait of Hormuz overnight, causing explosions and fires that left the ships unable to continue their voyages. Two more tankers reportedly turned back toward the Persian Gulf. If that sounds familiar, it should. Iran made almost exactly the same announcement on Tuesday. According to the IRGC Navy, two of Friday’s alleged mine strikes occurred north of Oman’s Khasab port, with the third near the Musandam Peninsula at the eastern end of the…",
-      "pub_date": "2026-12-04T09:12:00Z",
-      "pub_display": "December 4, 2026",
-      "category": "offshore",
-      "slug": "iran-claims-three-more-tankers-hit-mines-in-hormuz",
-      "read_time": 1,
-      "source": "OilPrice.com",
-      "filename": "article-iran-claims-three-more-tankers-hit-mines-in-hormuz.html"
-    },
-    {
-      "title": "NATO Divided Over Shooting Down Russian Missiles Over Ukraine",
-      "link": "https://oilprice.com/Geopolitics/Europe/NATO-Divided-Over-Shooting-Down-Russian-Missiles-Over-Ukraine.html",
-      "description": "NATO Secretary-General Mark Rutte said that there was \"no consensus\" within the military alliance on whether to shoot down Russian missiles heading toward the alliance in Ukrainian airspace, as the foreign ministers of member states met in Brussels on December 2. US Secretary of State Marco Rubio, who also attended the meeting, warned that Moscow's all-out war against Ukraine risked drawing other countries into a wider conflict. \"The only thing worse than the war that currently exists is a war that spreads into other countries,\" Rubio told a press…",
-      "pub_date": "2026-12-04T09:00:00Z",
-      "pub_display": "December 4, 2026",
-      "category": "technology",
-      "slug": "nato-divided-over-shooting-down-russian-missiles-over-ukraine",
-      "read_time": 1,
-      "source": "OilPrice.com",
-      "filename": "article-nato-divided-over-shooting-down-russian-missiles-over-ukraine.html"
-    },
-    {
-      "title": "UK Power Grid Chief Quits amid Supply Scrutiny",
-      "link": "https://www.rigzone.com/news/wire/uk_power_grid_chief_quits_amid_supply_scrutiny-04-dec-2026-185236-article/?rss=true",
-      "description": "Ofgem is investigating whether the grid operated within required safety standards, how operational decisions were made and whether problems were properly escalated.",
-      "pub_date": "2026-12-04T08:30:37Z",
-      "pub_display": "December 4, 2026",
-      "category": "markets",
-      "slug": "uk-power-grid-chief-quits-amid-supply-scrutiny",
-      "read_time": 1,
-      "source": "Rigzone Latest",
-      "filename": "article-uk-power-grid-chief-quits-amid-supply-scrutiny.html"
-    },
-    {
-      "title": "Europe Targets Fuel Supply to Russia in Meeting on Shadow Fleet Deterrence",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/Europe-Targets-Fuel-Supply-to-Russia-in-Meeting-on-Shadow-Fleet-Deterrence.html",
-      "description": "Western countries and allies led by the UK and France are discussing plans for sanctions against tankers supplying fuels to Russia in a summit in Paris on Friday centered on combating the shadow fleet. About 40 countries of the so-called Coalition of the Willing are taking part in the summit, aimed at discussing plans to further hit the shadow fleets that help Russia export and receive oil supplies. In recent months, Russia has stepped up imports of fuels as its own refining capacity has been severely slashed by Ukrainian drone strikes on refineries.…",
-      "pub_date": "2026-12-04T08:30:00Z",
-      "pub_display": "December 4, 2026",
-      "category": "lng",
-      "slug": "europe-targets-fuel-supply-to-russia-in-meeting-on-shadow-fleet-deterrence",
-      "read_time": 1,
-      "source": "OilPrice.com",
-      "filename": "article-europe-targets-fuel-supply-to-russia-in-meeting-on-shadow-fleet-deterrence.html"
     }
   ]
 }
