@@ -1,7 +1,55 @@
 {
-  "updated": "2026-12-12 00:57:37",
+  "updated": "2026-12-12 23:29:39",
   "count": 24,
   "articles": [
+    {
+      "title": "China and Europe Lead a Global Push for Electrification",
+      "link": "https://oilprice.com/Energy/Energy-General/China-and-Europe-Lead-a-Global-Push-for-Electrification.html",
+      "description": "While the United Nations’ COP31 climate summit may have ended with little consensus on next steps to tackle climate change, China, Europe, and several other countries left with plans for greater electrification. While the move is expected to help drive down global emissions, the lack of concrete consensus on how to achieve this transition leaves open the possibility of increased development of gas power plants for electricity production, rather than accelerating the adoption of purely low-carbon sources. China has transformed its energy sector…",
+      "pub_date": "2026-12-12T14:00:00Z",
+      "pub_display": "December 12, 2026",
+      "category": "production",
+      "slug": "china-and-europe-lead-a-global-push-for-electrification",
+      "read_time": 1,
+      "source": "OilPrice.com",
+      "filename": "article-china-and-europe-lead-a-global-push-for-electrification.html"
+    },
+    {
+      "title": "64% of Britons Say New Data Centers Would Hurt the Environment",
+      "link": "https://oilprice.com/Energy/Energy-General/64-of-Britons-Say-New-Data-Centers-Would-Hurt-the-Environment.html",
+      "description": "The BBC show Not MY Problem sees two “online satirists” discussing “the weird and worrying things happening in the world.” Watch a clip of the two hosts discussing data centres and “weird and worrying” is exactly what comes to mind. Thanks to the BBC, they’re also very much happening. In a recent episode, the hosts chortle at the fact that the government has designated data centres “critical national infrastructure.” One of them is tickled pink to explain that “data centres are now up…",
+      "pub_date": "2026-12-12T12:00:00Z",
+      "pub_display": "December 12, 2026",
+      "category": "technology",
+      "slug": "64-of-britons-say-new-data-centers-would-hurt-the-environment",
+      "read_time": 1,
+      "source": "OilPrice.com",
+      "filename": "article-64-of-britons-say-new-data-centers-would-hurt-the-environment.html"
+    },
+    {
+      "title": "IEA Sees Russian Refining at Decades Low",
+      "link": "https://www.rigzone.com/news/wire/iea_sees_russian_refining_at_decades_low-12-dec-2026-185295-article/?rss=true",
+      "description": "Ukrainian attacks have cut Russian oil refining to post-Soviet era lows and led to fuel shortages across the country, according to the IEA.",
+      "pub_date": "2026-12-12T12:00:00Z",
+      "pub_display": "December 12, 2026",
+      "category": "technology",
+      "slug": "iea-sees-russian-refining-at-decades-low",
+      "read_time": 1,
+      "source": "Rigzone Latest",
+      "filename": "article-iea-sees-russian-refining-at-decades-low.html"
+    },
+    {
+      "title": "Spain’s Shift to the Right Could Transform Its Energy Future",
+      "link": "https://oilprice.com/Energy/Energy-General/Spains-Shift-to-the-Right-Could-Transform-Its-Energy-Future.html",
+      "description": "Spain is the latest European country to swing to the right, as the conservative People’s Party (PP) claimed victory in parliamentary elections on 29th November and could form a coalition with the far-right Vox party. This came as voters ousted one of the continent’s most prominent left-wing leaders, Prime Minister Pedro Sánchez. Spain’s Socialist Workers’ Party (PSOE) has been in office for the last eight years, during which it pursued an energy policy of rapid expansion of renewable energy, emissions reductions,…",
+      "pub_date": "2026-12-12T10:00:00Z",
+      "pub_display": "December 12, 2026",
+      "category": "production",
+      "slug": "spain-s-shift-to-the-right-could-transform-its-energy-future",
+      "read_time": 1,
+      "source": "OilPrice.com",
+      "filename": "article-spain-s-shift-to-the-right-could-transform-its-energy-future.html"
+    },
     {
       "title": "Oil Falls to August Low",
       "link": "https://www.rigzone.com/news/wire/oil_falls_to_august_low-11-dec-2026-185300-article/?rss=true",
@@ -241,54 +289,6 @@
       "read_time": 1,
       "source": "OilPrice.com",
       "filename": "article-iran-s-oil-trade-faces-a-fresh-wave-of-u-s-sanctions.html"
-    },
-    {
-      "title": "Eco Atlantic starts 3D seismic survey offshore Namibia",
-      "link": "https://www.offshore-technology.com/news/eco-atlantic-3d-seismic-survey-offshore-namibia/",
-      "description": "Eco Atlantic Oil & Gas has begun acquiring about 6,000km² of 3D seismic data across and adjacent to two Walvis Basin licences offshore Namibia.",
-      "pub_date": "2026-12-11T09:50:26Z",
-      "pub_display": "December 11, 2026",
-      "category": "exploration",
-      "slug": "eco-atlantic-starts-3d-seismic-survey-offshore-namibia",
-      "read_time": 1,
-      "source": "Offshore Technology",
-      "filename": "article-eco-atlantic-starts-3d-seismic-survey-offshore-namibia.html"
-    },
-    {
-      "title": "Europa withdraws Cloughton appraisal well planning appeal",
-      "link": "https://www.offshore-technology.com/news/europa-withdraws-cloughton-well-planning/",
-      "description": "Europa Oil & Gas has withdrawn its planning appeal for a single appraisal well at the Cloughton gas discovery in North Yorkshire, UK, and will instead seek consent for up to six production wells drilled from one surface location.",
-      "pub_date": "2026-12-11T09:49:39Z",
-      "pub_display": "December 11, 2026",
-      "category": "production",
-      "slug": "europa-withdraws-cloughton-appraisal-well-planning-appeal",
-      "read_time": 1,
-      "source": "Offshore Technology",
-      "filename": "article-europa-withdraws-cloughton-appraisal-well-planning-appeal.html"
-    },
-    {
-      "title": "Oil Prices Slide 7% as Peace Hopes Outrun Gulf Risks",
-      "link": "https://oilprice.com/Energy/Energy-General/Oil-Prices-Slide-7-as-Peace-Hopes-Outrun-Gulf-Risks.html",
-      "description": "Brent fell 7% to $84 as political shifts turned bearish, while the IEA trimmed its 2027 surplus forecast and Dangote planned a 700,000 b/d Egypt refinery. Geopolitics has been a bullish factor for oil prices for most of 2026, yet this week’s political developments were overwhelmingly bearish. The ouster of Israeli prime minister Benjamin Netanyahu has lowered risks of resuming kinetic warfare in the Gulf, whilst the US House of Representatives’ passing of a bill seeking to end the US-Iran war could further restrict the White House’s…",
-      "pub_date": "2026-12-11T09:36:00Z",
-      "pub_display": "December 11, 2026",
-      "category": "markets",
-      "slug": "oil-prices-slide-7-as-peace-hopes-outrun-gulf-risks",
-      "read_time": 1,
-      "source": "OilPrice.com",
-      "filename": "article-oil-prices-slide-7-as-peace-hopes-outrun-gulf-risks.html"
-    },
-    {
-      "title": "Nigeria Is Selling More Oil but Still Pumping Well Short of 2 Million Bpd",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/Nigeria-Is-Selling-More-Oil-but-Still-Pumping-Well-Short-of-2-Million-Bpd.html",
-      "description": "Nigeria raised its crude oil and condensate sales in October, amid essentially flat production compared with the previous month, data by the Nigerian National Petroleum Company (NNPC) showed. Nigeria’s crude oil production inched down to 1.44 million barrels per day (bpd) in October from 1.45 million bpd in September, while condensate output fell slightly to 230,000 bpd from 240,000 bpd, NNPC said in its monthly report for October. Despite the marginal drop in crude and condensate production, Nigeria’s combined crude oil, condensate,…",
-      "pub_date": "2026-12-11T09:30:00Z",
-      "pub_display": "December 11, 2026",
-      "category": "production",
-      "slug": "nigeria-is-selling-more-oil-but-still-pumping-well-short-of-2-million-bpd",
-      "read_time": 1,
-      "source": "OilPrice.com",
-      "filename": "article-nigeria-is-selling-more-oil-but-still-pumping-well-short-of-2-million-bpd.html"
     }
   ]
 }
