@@ -1,7 +1,43 @@
 {
-  "updated": "2026-12-25 15:20:13",
+  "updated": "2026-12-26 14:33:01",
   "count": 24,
   "articles": [
+    {
+      "title": "Trump Signs Farm Policy Package in Biofuel Boost",
+      "link": "https://www.rigzone.com/news/wire/trump_signs_farm_policy_package_in_biofuel_boost-26-dec-2026-185403-article/?rss=true",
+      "description": "President Donald Trump signed into law a significant farm policy package that will allow for higher ethanol gasoline to be sold year-round, hailing a bipartisan compromise before Democrats take power in Congress in the new year.",
+      "pub_date": "2026-12-26T11:00:00Z",
+      "pub_display": "December 26, 2026",
+      "category": "regulations",
+      "slug": "trump-signs-farm-policy-package-in-biofuel-boost",
+      "read_time": 1,
+      "source": "Rigzone Latest",
+      "filename": "article-trump-signs-farm-policy-package-in-biofuel-boost.html"
+    },
+    {
+      "title": "World’s Largest Wind Farm Begins Operations in North Sea",
+      "link": "https://oilprice.com/Alternative-Energy/Wind-Power/Worlds-Largest-Wind-Farm-Begins-Operations-in-North-Sea.html",
+      "description": "The blades have started turning on the world’s largest wind farm, located about 74 miles off England’s Norfolk coast. First power was generated from the Hornsea 3 offshore wind farm project, which is jointly owned by Denmark’s Ørsted and Apollo-managed funds. The site covers about 269 square miles or 696 square kilometers. According to a news release, when fully operational, Hornsea 3 will be capable of generating 2.9GW of renewable power, enough to supply more than 3.3 million UK homes. It is the third wind farm…",
+      "pub_date": "2026-12-25T16:00:00Z",
+      "pub_display": "December 25, 2026",
+      "category": "markets",
+      "slug": "world-s-largest-wind-farm-begins-operations-in-north-sea",
+      "read_time": 1,
+      "source": "OilPrice.com",
+      "filename": "article-world-s-largest-wind-farm-begins-operations-in-north-sea.html"
+    },
+    {
+      "title": "Can Nigeria Become an Oil Powerhouse and a Clean Energy Leader?",
+      "link": "https://oilprice.com/Energy/Energy-General/Can-Nigeria-Become-an-Oil-Powerhouse-and-a-Clean-Energy-Leader.html",
+      "description": "Nigeria is steadily expanding its oil and gas production while also pursuing long-term ambitions to develop its renewable energy capacity to support a green transition. The government hopes to add value to drilling operations by developing the country’s refining capacity. Meanwhile, the development of more wind and solar projects is expected to help Nigeria achieve its longer-term energy security goals. In August, President Bola Ahmed Tinubu signed the Deep Offshore Oil and Gas Projects Incentive (Tax Remission) Order 2026 to encourage greater…",
+      "pub_date": "2026-12-25T14:00:00Z",
+      "pub_display": "December 25, 2026",
+      "category": "regulations",
+      "slug": "can-nigeria-become-an-oil-powerhouse-and-a-clean-energy-leader",
+      "read_time": 1,
+      "source": "OilPrice.com",
+      "filename": "article-can-nigeria-become-an-oil-powerhouse-and-a-clean-energy-leader.html"
+    },
     {
       "title": "Devon Faces $50MM Court Order in Wastewater Row",
       "link": "https://www.rigzone.com/news/wire/devon_faces_50mm_court_order_in_wastewater_row-25-dec-2026-185402-article/?rss=true",
@@ -171,18 +207,6 @@
       "filename": "article-woodside-ships-first-lng-cargo-from-scarborough-energy-project.html"
     },
     {
-      "title": "These Zombie Energy Projects Are Rising From the Dead",
-      "link": "https://oilprice.com/Energy/Energy-General/These-Zombie-Energy-Projects-Are-Rising-From-the-Dead.html",
-      "description": "Over the course of the global clean energy transition, we’ve been promised many silver-bullet solutions that were supposed to save the world and the climate, from nuclear fusion to algal biofuels to green hydrogen. As of today, none of those panaceas have materialized. Some are still in the pipeline, inching ever closer to scientific and economic viability, while others have been lost to the sands of time. Many megaprojects are somewhere in between: projects that were once supposed to serve as our saviors are now zombies, undead and yet refusing…",
-      "pub_date": "2026-12-24T12:00:00Z",
-      "pub_display": "December 24, 2026",
-      "category": "pipeline",
-      "slug": "these-zombie-energy-projects-are-rising-from-the-dead",
-      "read_time": 1,
-      "source": "OilPrice.com",
-      "filename": "article-these-zombie-energy-projects-are-rising-from-the-dead.html"
-    },
-    {
       "title": "Abu Dhabi’s IRHGT commits $1.3bn to Essar energy assets",
       "link": "https://www.offshore-technology.com/news/irhgt-investment-essar-energy-assets/",
       "description": "Abu Dhabi-based IRH Global Trading (IRHGT) has agreed to invest $1.25bn in the Essar Energy Platform as part of a new strategic partnership with India-founded conglomerate Essar Group.",
@@ -265,30 +289,6 @@
       "read_time": 1,
       "source": "Offshore Technology",
       "filename": "article-harbour-energy-to-sell-andaman-sea-licences-to-posco-for-120m.html"
-    },
-    {
-      "title": "Oil Falls as Trump Eases Iran Strike Fears",
-      "link": "https://www.rigzone.com/news/wire/oil_falls_as_trump_eases_iran_strike_fears-23-dec-2026-185394-article/?rss=true",
-      "description": "Oil fell more than 3% as Trump signaled no immediate plans to strike Iran.",
-      "pub_date": "2026-12-23T21:42:11Z",
-      "pub_display": "December 23, 2026",
-      "category": "production",
-      "slug": "oil-falls-as-trump-eases-iran-strike-fears",
-      "read_time": 1,
-      "source": "Rigzone Latest",
-      "filename": "article-oil-falls-as-trump-eases-iran-strike-fears.html"
-    },
-    {
-      "title": "Trump Taps Agen as New Comms Chief",
-      "link": "https://www.rigzone.com/news/wire/trump_taps_agen_as_new_comms_chief-23-dec-2026-185390-article/?rss=true",
-      "description": "President Donald Trump is tapping Jarrod Agen, the executive director of his energy council, as the next White House communications director, according to a person familiar with the matter.",
-      "pub_date": "2026-12-23T20:00:00Z",
-      "pub_display": "December 23, 2026",
-      "category": "production",
-      "slug": "trump-taps-agen-as-new-comms-chief",
-      "read_time": 1,
-      "source": "Rigzone Latest",
-      "filename": "article-trump-taps-agen-as-new-comms-chief.html"
     }
   ]
 }
