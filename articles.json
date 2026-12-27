@@ -1,7 +1,43 @@
 {
-  "updated": "2026-12-26 14:33:01",
+  "updated": "2026-12-27 14:56:42",
   "count": 24,
   "articles": [
+    {
+      "title": "Former BP CEO Joins Mercuria as Chair",
+      "link": "https://www.rigzone.com/news/wire/former_bp_ceo_joins_mercuria_as_chair-27-dec-2026-185404-article/?rss=true",
+      "description": "Auchincloss, who was suddenly removed from the helm of BP at the end of 2025, will take up the role in the new year.",
+      "pub_date": "2026-12-27T11:00:01Z",
+      "pub_display": "December 27, 2026",
+      "category": "technology",
+      "slug": "former-bp-ceo-joins-mercuria-as-chair",
+      "read_time": 1,
+      "source": "Rigzone Latest",
+      "filename": "article-former-bp-ceo-joins-mercuria-as-chair.html"
+    },
+    {
+      "title": "Inside The U.S. Oil Play Unlocking Iraq’s 12 Million Bpd Megafield Reset",
+      "link": "https://oilprice.com/Energy/Crude-Oil/Inside-The-US-Oil-Play-Unlocking-Iraqs-12-Million-Bpd-Megafield-Reset.html",
+      "description": "As Iraq pushes OPEC+ to raise its quota to 5.9 million barrels per day (bpd) while pursuing a long-term domestic capacity target of 10 million bpd by 2030–2032, Baghdad last week signed deals with U.S. majors ExxonMobil and Chevron to respectively develop the supergiant Majnoon and West Qurna 2 oilfields. ExxonMobil’s contract for Majnoon targets a production capacity of 970,000 bpd and -- crucially -- also covers the second phase of the Common Seawater Supply Project (CSSP), with a capacity of 2.5 million bpd. Meanwhile, Chevron’s…",
+      "pub_date": "2026-12-26T18:00:00Z",
+      "pub_display": "December 26, 2026",
+      "category": "production",
+      "slug": "inside-the-u-s-oil-play-unlocking-iraq-s-12-million-bpd-megafield-reset",
+      "read_time": 1,
+      "source": "OilPrice.com",
+      "filename": "article-inside-the-u-s-oil-play-unlocking-iraq-s-12-million-bpd-megafield-reset.html"
+    },
+    {
+      "title": "The Hidden Cost of the World’s Nuclear Revival",
+      "link": "https://oilprice.com/Alternative-Energy/Nuclear-Power/The-Hidden-Cost-of-the-Worlds-Nuclear-Revival.html",
+      "description": "A nuclear renaissance is taking place worldwide, as governments look to diversify their energy mixes and reduce reliance on fossil fuels to boost energy security. Nuclear energy can provide abundant clean power for several decades, with greater reliability than renewable energy. However, decommissioning a nuclear reactor can be an arduous process that costs billions of dollars and can take several decades to complete. When a utility decides to permanently shut down a nuclear power plant, it must undergo decommissioning, a process that involves…",
+      "pub_date": "2026-12-26T14:00:00Z",
+      "pub_display": "December 26, 2026",
+      "category": "technology",
+      "slug": "the-hidden-cost-of-the-world-s-nuclear-revival",
+      "read_time": 1,
+      "source": "OilPrice.com",
+      "filename": "article-the-hidden-cost-of-the-world-s-nuclear-revival.html"
+    },
     {
       "title": "Trump Signs Farm Policy Package in Biofuel Boost",
       "link": "https://www.rigzone.com/news/wire/trump_signs_farm_policy_package_in_biofuel_boost-26-dec-2026-185403-article/?rss=true",
@@ -13,6 +49,18 @@
       "read_time": 1,
       "source": "Rigzone Latest",
       "filename": "article-trump-signs-farm-policy-package-in-biofuel-boost.html"
+    },
+    {
+      "title": "7 Commodities That Could Choke the Clean Energy Boom",
+      "link": "https://oilprice.com/Metals/Commodities/7-Commodities-That-Could-Choke-the-Clean-Energy-Boom.html",
+      "description": "We all know that lithium is absolutely critical to the clean energy transition, but it’s far from the only make-or-break critical mineral increasingly upholding the global energy sector. A wide range of obscure metals are now cash cows with increasing sway in the global economy. “The transition could require as much as $173 trillion in energy supply and infrastructure investment over the next three decades,” Bloomberg reported in 2021, based on findings from BloombergNEF, “and will reverberate from lithium-rich salt…",
+      "pub_date": "2026-12-26T10:00:00Z",
+      "pub_display": "December 26, 2026",
+      "category": "markets",
+      "slug": "7-commodities-that-could-choke-the-clean-energy-boom",
+      "read_time": 1,
+      "source": "OilPrice.com",
+      "filename": "article-7-commodities-that-could-choke-the-clean-energy-boom.html"
     },
     {
       "title": "World’s Largest Wind Farm Begins Operations in North Sea",
@@ -231,18 +279,6 @@
       "filename": "article-uniper-completes-sale-of-opal-pipeline-stake-to-hy24.html"
     },
     {
-      "title": "Syria’s Energy Comeback Threatens Russia’s Middle Eastern Ambitions",
-      "link": "https://oilprice.com/Geopolitics/Middle-East/Syrias-Energy-Comeback-Threatens-Russias-Middle-Eastern-Ambitions.html",
-      "description": "The contracts signed last week by four Saudi Arabian companies with Hunt International Middle East in Damascus mark the onset of the next key phase in the rebuilding of Syria’s oil, gas, and power infrastructure following the removal of Bashar al-Assad in December 2025 that was catalysed by the West. Rather than filling the resultant power vacuum with another Iraq-style occupation or any approximation of that, the West has instead opted for a reconstruction model fronted by powerful Arab states, with Western firms embedded behind them. Hunt…",
-      "pub_date": "2026-12-24T10:00:00Z",
-      "pub_display": "December 24, 2026",
-      "category": "markets",
-      "slug": "syria-s-energy-comeback-threatens-russia-s-middle-eastern-ambitions",
-      "read_time": 1,
-      "source": "OilPrice.com",
-      "filename": "article-syria-s-energy-comeback-threatens-russia-s-middle-eastern-ambitions.html"
-    },
-    {
       "title": "Oil Gives Back War Premium After Tanker Attacks Spark Rally",
       "link": "https://oilprice.com/Energy/Oil-Prices/Oil-Gives-Back-War-Premium-After-Tanker-Attacks-Spark-Rally.html",
       "description": "Oil traders put the war premium back into crude this week after attacks on tankers and reported strikes on Saudi energy facilities raised the risk to Middle East supply. By Wednesday, sellers were taking some of it back out after President Donald Trump said the U.S. had no immediate plan for new military action against Iran. The pullback erased Tuesday’s gains in WTI and Brent, but February WTI remained slightly higher for the week. A surprise build in U.S. crude inventories and a firmer dollar added to Wednesday’s selling pressure.…",
@@ -253,42 +289,6 @@
       "read_time": 1,
       "source": "OilPrice.com",
       "filename": "article-oil-gives-back-war-premium-after-tanker-attacks-spark-rally.html"
-    },
-    {
-      "title": "Brazil Solar Installations Expected to Slow Down Further after Overbuild",
-      "link": "https://www.rigzone.com/news/wire/brazil_solar_installations_expected_to_slow_down_further_after_overbuild-24-dec-2026-185396-article/?rss=true",
-      "description": "Construction of new solar projects in Brazil is forecast to decline for a third consecutive year in 2027 as the nation grapples with too many panels providing power to the grid.",
-      "pub_date": "2026-12-24T09:00:23Z",
-      "pub_display": "December 24, 2026",
-      "category": "regulations",
-      "slug": "brazil-solar-installations-expected-to-slow-down-further-after-overbuild",
-      "read_time": 1,
-      "source": "Rigzone Latest",
-      "filename": "article-brazil-solar-installations-expected-to-slow-down-further-after-overbuild.html"
-    },
-    {
-      "title": "XRG to Acquire Stake in Browse Gas Project",
-      "link": "https://www.rigzone.com/news/wire/xrg_to_acquire_stake_in_browse_gas_project-24-dec-2026-185395-article/?rss=true",
-      "description": "XRG will acquire a 10.67 percent interest for $225 million, plus a further $175 million if the venture makes a final investment decision by June 30, 2032, Woodside said.",
-      "pub_date": "2026-12-24T08:21:38Z",
-      "pub_display": "December 24, 2026",
-      "category": "technology",
-      "slug": "xrg-to-acquire-stake-in-browse-gas-project",
-      "read_time": 1,
-      "source": "Rigzone Latest",
-      "filename": "article-xrg-to-acquire-stake-in-browse-gas-project.html"
-    },
-    {
-      "title": "Harbour Energy to sell Andaman Sea licences to Posco for $120m",
-      "link": "https://www.offshore-technology.com/news/harbour-energy-to-sell-andaman-licences-posco/",
-      "description": "UK-based Harbour Energy has agreed to sell its interests in the Andaman Sea licences in Indonesia to Posco International for $120m in cash.",
-      "pub_date": "2026-12-24T07:49:28Z",
-      "pub_display": "December 24, 2026",
-      "category": "upstream",
-      "slug": "harbour-energy-to-sell-andaman-sea-licences-to-posco-for-120m",
-      "read_time": 1,
-      "source": "Offshore Technology",
-      "filename": "article-harbour-energy-to-sell-andaman-sea-licences-to-posco-for-120m.html"
     }
   ]
 }
